@@ -7,7 +7,7 @@
 
 - 💼 I'm currently working as **SDE** at **Cognida.ai**.
 
-- 🌱 I’m currently learning about **AI/ML**.
+- 🌱 I’m currently learning about **Gen AI**.
 
 <!--- 🤝 I’m looking for help with **React** -->
 
